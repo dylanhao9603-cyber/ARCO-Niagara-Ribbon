@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="name desc">
+<title id="name">Shared boundary and alternative connections</title>
+<desc id="desc">Two spans meet at the same three amber points. Two local choices on the right use the same four corners and opposite diagonals.</desc>
+<rect width="1200" height="320" rx="16" fill="#09121a"/>
+<path d="M600 32V288" stroke="#344452"/>
+<g font-family="sans-serif" font-size="24" font-weight="bold" fill="#eff6fb">
+<text x="48" y="51">03   Shared cross-section</text>
+<text x="648" y="51">04   Local connections</text>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+<path d="M60 136L292 88V202L60 228Z" stroke="#9bcfff" fill="#112d47"/>
+<path d="M292 88L534 108V224L292 202Z" stroke="#6df4cd" fill="#103c3d"/>
+<path d="M60 136L292 145 60 228" stroke="#9bcfff" fill="none"/>
+<path d="M292 88L534 137 292 145 534 166M292 145L534 195 292 202" stroke="#6df4cd" fill="none"/>
+<path d="M292 88V202" stroke="#ffbd88" stroke-width="5"/>
+<g fill="#ffbd88" stroke="#09121a">
+<circle cx="292" cy="88" r="8"/><circle cx="292" cy="145" r="8"/><circle cx="292" cy="202" r="8"/>
+</g>
+<g stroke="#b7cfdd" fill="#112632">
+<path d="M666 122L852 88 874 186 688 222Z"/>
+<path d="M924 122L1110 88 1132 186 946 222Z"/>
+</g>
+<path d="M666 122L874 186M1110 88L946 222" stroke="#6df4cd" stroke-width="4"/>
+</g>
+<g font-family="sans-serif" font-size="20" text-anchor="middle" fill="#c8d7df">
+<text x="292" y="277" fill="#ffbd88">One boundary for both spans</text>
+<text x="770" y="277">Diagonal A</text><text x="1028" y="277">Diagonal B</text>
+</g>
+</svg>

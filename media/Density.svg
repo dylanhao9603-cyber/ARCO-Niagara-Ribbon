@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="name desc">
+<title id="name">Sampling a ribbon in two directions</title>
+<desc id="desc">A fixed grid on the left. On the right, cross sections move closer together at the bend and the strip gains more divisions across its width. Concept sketch only.</desc>
+<rect width="1200" height="312" fill="#09121a" rx="16"/>
+<path d="M600 32V280" stroke="#344452"/>
+<g font-family="sans-serif" font-weight="bold" font-size="24">
+<text x="48" y="51" fill="#ffbd88">01   Fixed density</text>
+<text x="648" y="51" fill="#6df4cd">02   Joint adaptation</text>
+</g>
+<g stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8">
+<g transform="translate(62 87)" stroke="#ffbd88" fill="none">
+<path d="M0 60H120L180 58 240 50 300 24 360 8 420 26 480 55V139L420 110 360 92 300 108 240 134 180 142 120 144H0Z" fill="#332723"/>
+<path d="M60 60V144M120 60V144M180 58V142M240 50V134M300 24V108M360 8V92M420 26V110M0 81H120L180 79 240 71 300 45 360 29 420 47 480 76M0 102H120L180 100 240 92 300 66 360 50 420 68 480 97M0 123H120L180 121 240 113 300 87 360 71 420 89 480 118"/>
+<g opacity="0.65" stroke-width="1.2">
+<path transform="translate(0 0)" d="M0 60L60 81M60 60L120 81M120 60L180 79M180 58L240 71M240 50L300 45M300 24L360 29M360 8L420 47M420 26L480 76"/>
+<path transform="translate(0 21)" d="M0 60L60 81M60 60L120 81M120 60L180 79M180 58L240 71M240 50L300 45M300 24L360 29M360 8L420 47M420 26L480 76"/>
+<path transform="translate(0 42)" d="M0 60L60 81M60 60L120 81M120 60L180 79M180 58L240 71M240 50L300 45M300 24L360 29M360 8L420 47M420 26L480 76"/>
+<path transform="translate(0 63)" d="M0 60L60 81M60 60L120 81M120 60L180 79M180 58L240 71M240 50L300 45M300 24L360 29M360 8L420 47M420 26L480 76"/>
+</g></g>
+<g transform="translate(662 87)" stroke="#6df4cd" fill="none">
+<path d="M0 60L180 58 240 50 300 24 360 8 420 26 480 55V139L420 110 360 92 300 108 240 134 180 142 0 144Z" fill="#0d3637"/>
+<path d="M180 58V142M240 50V134M300 24V108M360 8V92M420 26V110"/>
+<path d="M0 144L180 58 240 92 180 142M240 50L300 45 240 92 300 66M240 92L300 87 240 134M300 45L360 29M300 66L360 50M300 87L360 71M300 24L360 29M300 45L360 50M300 66L360 71M300 87L360 92M360 29L420 26M360 29L420 68 360 50M420 68L360 71 420 110M420 68L480 55M420 68L480 139" opacity=".84"/>
+<g fill="#6df4cd" stroke="none">
+<circle cx="240" cy="92" r="4"/><circle cx="300" cy="45" r="4"/><circle cx="300" cy="66" r="4"/><circle cx="300" cy="87" r="4"/><circle cx="360" cy="29" r="4"/><circle cx="360" cy="50" r="4"/><circle cx="360" cy="71" r="4"/><circle cx="420" cy="68" r="4"/>
+</g></g>
+<path stroke="#c8d7df" d="M62 270H154L146 264M154 270L146 276M352 283V257L346 264M352 257L358 264" fill="none"/>
+</g>
+<g fill="#c8d7df" font-family="sans-serif" font-size="19">
+<text x="170" y="277">Length</text><text x="370" y="277">Width</text><text x="662" y="277">Fewer cuts</text><text x="1142" y="277" text-anchor="end">More detail at the bend</text>
+</g>
+</svg>
